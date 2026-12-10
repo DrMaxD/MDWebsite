@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -205,16 +206,94 @@ body {
   opacity: 0.8;
 }
 
+/* ── iOS Safari: background-attachment: fixed is broken on iOS ── */
+@supports (-webkit-touch-callout: none) {
+  body {
+    background-attachment: scroll;
+  }
+}
+
+/* ── Touch devices: swap hover effects for active states ── */
+@media (hover: none) and (pointer: coarse) {
+  .card:hover {
+    transform: none;
+    background-color: rgba(255, 255, 255, 0.13);
+    box-shadow: none;
+  }
+
+  .card:active {
+    background-color: rgba(255, 255, 255, 0.26);
+    transform: scale(0.97);
+    transition: transform 0.1s, background-color 0.1s;
+  }
+
+  .back-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .back-link:hover {
+    opacity: 0.8;
+    text-decoration: none;
+  }
+}
+
+/* ── Tablet / iPad ── */
+@media (min-width: 681px) and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 18px;
+  }
+
+  .detail-image {
+    aspect-ratio: 4 / 3;
+    font-size: 5em;
+  }
+
+  .detail-grid {
+    grid-template-columns: 1fr 1.6fr;
+  }
+
+  .info-box {
+    font-size: 1.05em;
+    padding: 18px;
+  }
+
+  .back-link {
+    font-size: 1.15em;
+  }
+}
+
+/* ── Phone ── */
 @media (max-width: 680px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
   .detail-grid {
     grid-template-columns: 1fr;
   }
 
   .detail-image {
+    aspect-ratio: 4 / 3;
     font-size: 4.5em;
   }
 
   .page-header {
     font-size: 2em;
+  }
+
+  .detail-title {
+    font-size: 1.9em;
+  }
+
+  .groups-container {
+    padding: 0 14px 40px;
+  }
+
+  .detail-wrapper {
+    padding: 0 14px 20px;
   }
 }
