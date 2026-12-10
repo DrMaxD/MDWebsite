@@ -1,167 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Max Debin</title>
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
-      body {
-        font-family: Arial, sans-serif;
-        background: url("./images/background.jpg") no-repeat center center fixed;
-        background-size: cover;
-        color: black;
-      }
-
-      header {
-        text-align: center;
-        background-color: rgba(0, 0, 0, 0);
-        padding: 20px;
-        color: white;
-        font-size: 2.5em;
-        font-weight: bold;
-      }
-
-      section {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: calc(100vh - 180px);
-        padding: 20px;
-      }
-
-      nav {
-        background-color: transparent;
-        color: white;
-        padding: 20px;
-        width: 200px;
-        height: fit-content;
-        margin-right: 20px;
-        border-radius: 10px;
-      }
-
-      nav ul {
-        list-style-type: none;
-      }
-
-      nav li {
-        margin-bottom: 15px;
-      }
-
-      nav a {
-        text-decoration: none;
-        color: white;
-        font-size: 1.8em;
-      }
-
-      article {
-        background-color: rgba(255, 255, 255, 0.9);
-        padding: 20px;
-        width: 400px;
-        border-radius: 10px;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        text-align: left;
-        font-size: 1.1em;
-      }
-
-      footer {
-        background-color: rgba(0, 0, 0, 0);
-        color: white;
-        text-align: center;
-        padding: 10px;
-        font-size: 0.9em;
-        position: relative;
-      }
-
-      .social-links {
-        display: flex;
-        justify-content: center;
-        margin-top: 20px;
-      }
-
-      .social-links a {
-        margin: 0 10px;
-        text-decoration: none;
-        color: white;
-      }
-
-      .social-links img {
-        width: 40px;
-        height: 40px;
-        border: 2px solid white;
-      }
-
-      .hidden-nav {
-        position: fixed;
-        bottom: 14px;
-        right: 18px;
-        font-size: 1.1em;
-        text-decoration: none;
-        opacity: 0.08;
-        transition: opacity 0.3s;
-      }
-
-      .hidden-nav:hover {
-        opacity: 0.55;
-      }
-
-      @media (max-width: 768px) {
-        section {
-          flex-direction: column;
-          align-items: center;
-        }
-
-        nav {
-          margin-right: 0;
-          margin-bottom: 20px;
-          width: 100%;
-          text-align: center;
-        }
-
-        article {
-          width: 100%;
-        }
-      }
-    </style>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Max Debin — Cybersecurity &amp; Systems Administration</title>
+    <meta name="description" content="Max Debin — cybersecurity student at Marist University focused on security operations and systems administration." />
+    <meta name="theme-color" content="#0d1117" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/main.js" defer></script>
   </head>
   <body>
-    <header>Max Debin</header>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <section>
-      <nav>
-        <ul>
-          <li><a href="aboutme.html">About Me</a></li>
-          <br />
-          <li><a href="projects.html">Projects / Experiences</a></li>
-          <br />
-          <li><a href="resume.html">Resume</a></li>
-          <br />
-          <li><a href="contactme.html">Contact Me</a></li>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Primary">
+        <a class="brand" href="#top">max<span class="accent">@</span>debin</a>
+        <ul class="nav-links">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#labs">Labs</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+    </header>
 
-      <article>
-        <p>
-          This is the official webpage for Max Debin. The primary purpose of
-          this site is to help build a portfolio and help me advertise myself
-          for the future.
-        </p>
-      </article>
-    </section>
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow">Cybersecurity · Systems Administration</p>
+          <h1 id="hero-title">Max Debin</h1>
+          <p class="lede">
+            Cybersecurity senior at Marist University. I've triaged alerts in
+            Splunk ES at RTX BBN, rolled out MFA company-wide at Steve Madden,
+            and researched vulnerability prioritization with MITRE.
+          </p>
+          <p class="meta mono">B.S. Cybersecurity · May 2027 · Open to security &amp; sysadmin roles</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="assets/resume.pdf" download="Max_Debin_Resume.pdf">Resume (PDF)</a>
+            <a class="btn" href="#contact">Contact</a>
+            <a class="btn" href="https://github.com/DrMaxD">GitHub</a>
+          </div>
+        </div>
 
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/max-debin/">
-        <img src="./images/linkedin.png" alt="LinkedIn" />
-      </a>
-      <a href="https://github.com/DrMaxD">
-        <img src="./images/github.png" alt="GitHub" />
-      </a>
-    <footer>&copy; 2025 Max Debin. All rights reserved.</footer>
-    <a class="hidden-nav" href="Cocktails/cocktails.html" title="Cocktails">🍸</a>
+        <div class="terminal" aria-label="Interactive terminal">
+          <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><p class="mono">~/max</p></div>
+          <div class="term-body mono" id="term-out" role="log" aria-live="polite">
+            <p><span class="prompt">$</span> whoami</p>
+            <p>max debin — security student, sysadmin intern @ rtx bbn, club president</p>
+            <p class="muted">type <kbd>help</kbd> for commands</p>
+          </div>
+          <form class="term-input mono" id="term-form" autocomplete="off">
+            <label for="term-cmd"><span class="prompt">$</span><span class="sr-only">Terminal command</span></label>
+            <input id="term-cmd" type="text" spellcheck="false" autocapitalize="off" />
+          </form>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section wrap" id="experience" aria-labelledby="exp-title">
+        <h2 id="exp-title"><span class="num mono">01</span> Experience</h2>
+
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-head">
+              <h3>System Administrator Intern <span class="at">· RTX BBN</span></h3>
+              <p class="date mono">May 2026 – Aug 2026</p>
+            </div>
+            <ul>
+              <li>Triaged notable events in Splunk ES using SPL, classifying alerts as true positive, false positive, or benign.</li>
+              <li>Built a Splunk dashboard flagging hosts with no log activity for 48+ hours, surfacing logging gaps for follow-up.</li>
+              <li>Configured Server Technology PDUs from factory defaults to production static IPs using IPAM and Linux networking tools.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Splunk ES</li><li>SPL</li><li>IPAM</li><li>Linux</li></ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>System Administrator Intern <span class="at">· Steve Madden</span></h3>
+              <p class="date mono">Jun 2025 – Aug 2025</p>
+            </div>
+            <ul>
+              <li>Migrated nearly all corporate employees to MFA using Azure and Microsoft 365.</li>
+              <li>Automated emergency-response configuration with PowerShell; managed access through Active Directory groups.</li>
+              <li>Built an offline Windows 11 imaging pipeline using MDT, WDS, and PXE to standardize workstation setup.</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies"><li>Azure</li><li>M365</li><li>PowerShell</li><li>AD</li><li>MDT/WDS</li></ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>Geek Squad Agent <span class="at">· Best Buy</span></h3>
+              <p class="date mono">May 2024 – Jan 2025</p>
+            </div>
+            <ul>
+              <li>Resolved hardware and software issues for customers and trained new hires.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 class="subhead">Leadership</h3>
+        <div class="mini-grid">
+          <div class="mini">
+            <p class="date mono">Jan 2025 – Dec 2026</p>
+            <h4>President, Cybersecurity Club</h4>
+            <p>Lead a 5-person executive board owning red team, infrastructure, and inter-club events; run weekly meetings and elections.</p>
+          </div>
+          <div class="mini">
+            <p class="date mono">Aug 2025 – Dec 2025</p>
+            <h4>Cybersecurity Teaching Assistant</h4>
+            <p>Led class sessions through the course's main VM lab — building, attacking, and defending a network — and helped develop curriculum.</p>
+          </div>
+          <div class="mini">
+            <p class="date mono">Aug 2024 – Nov 2026</p>
+            <h4>Drum Major, Marching Band</h4>
+            <p>Lead the band at games and performances as the link between directors and section leaders.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section wrap" id="projects" aria-labelledby="proj-title">
+        <h2 id="proj-title"><span class="num mono">02</span> Projects</h2>
+
+        <div class="cards">
+          <article class="card">
+            <p class="card-kicker mono">Research · with MITRE · Jan 2025 – May 2026</p>
+            <h3>Vulnerability Prioritization (VPRSS)</h3>
+            <p>
+              Designed a scoring model that ranks vulnerabilities by
+              organizational relevance using cyber threat intelligence, and
+              built an LLM-based CTI-to-ATT&amp;CK mapper that raised accuracy
+              from 52% to 73% on 242 CVEs.
+            </p>
+            <ul class="tags" aria-label="Technologies"><li>MITRE ATT&amp;CK</li><li>LLMs</li><li>PostgreSQL</li><li>Python</li></ul>
+            <dl class="docs">
+              <div>
+                <dt>VPRSS scoring</dt>
+                <dd><a href="assets/research/vprss-paper.pdf">Paper<span class="sr-only"> on the VPRSS scoring system</span> (PDF)</a> · <a href="assets/research/vprss-poster.pdf">Poster<span class="sr-only"> on the VPRSS scoring system</span> (PDF)</a></dd>
+              </div>
+              <div>
+                <dt>CTI Mapper</dt>
+                <dd><a href="assets/research/cti-mapper-paper.pdf">Paper<span class="sr-only"> on the CTI Mapper</span> (PDF)</a> · <a href="assets/research/cti-mapper-poster.pdf">Poster<span class="sr-only"> on the CTI Mapper</span> (PDF)</a></dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker mono">Internship Capstone</p>
+            <h3>K-Swiss Acquisition Pitch</h3>
+            <p>
+              Team pitch for a Steve Madden acquisition of K-Swiss, including a
+              rebranded mockup of the K-Swiss storefront.
+            </p>
+            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="card-link" href="Capstone/madden.html">View site <span aria-hidden="true">→</span><span class="sr-only"> for the K-Swiss pitch</span></a>
+          </article>
+
+          <article class="card card-wide">
+            <div>
+              <p class="card-kicker mono">Course Lab · May 2025</p>
+              <h3>Attack &amp; Detection Lab</h3>
+              <p class="card-sub">Intro to Cybersecurity · Marist University</p>
+              <p>
+                Built a 4-VM isolated network in VMware. Scanned the target with
+                Nmap, exploited the vsftpd 2.3.4 backdoor in Metasploit for a
+                root shell, then traced the attack in Splunk from a Kali Purple
+                analyst box.
+              </p>
+              <ul class="tags" aria-label="Technologies"><li>VMware</li><li>Nmap</li><li>Metasploit</li><li>pfSense</li><li>Splunk</li></ul>
+              <a class="card-link" href="assets/Attack%20%26%20Detection%20Lab.pdf">View presentation (PDF) <span aria-hidden="true">→</span><span class="sr-only"> for the attack and detection lab</span></a>
+            </div>
+            <figure class="diagram">
+              <svg viewBox="0 0 400 200" role="img" aria-labelledby="lab-title lab-desc">
+                <title id="lab-title">Attack and detection lab network diagram</title>
+                <desc id="lab-desc">A Kali Linux attacker on the WAN side passes through a pfSense firewall to a Metasploitable2 target on the LAN. A Kali Purple analyst box runs Splunk to trace the attack.</desc>
+                <g class="d-links">
+                  <line x1="110" y1="64" x2="150" y2="64" />
+                  <line x1="250" y1="64" x2="275" y2="64" />
+                  <line x1="200" y1="88" x2="200" y2="136" class="d-dash" />
+                </g>
+                <g class="d-node d-attack"><rect x="10" y="40" width="100" height="48" rx="8" /><text x="60" y="61">Kali</text><text x="60" y="77" class="d-sub">attacker</text></g>
+                <g class="d-node d-fw"><rect x="150" y="40" width="100" height="48" rx="8" /><text x="200" y="61">pfSense</text><text x="200" y="77" class="d-sub">firewall / IDS</text></g>
+                <g class="d-node"><rect x="275" y="40" width="120" height="48" rx="8" /><text x="335" y="61">Metasploitable2</text><text x="335" y="77" class="d-sub">target</text></g>
+                <g class="d-node"><rect x="140" y="136" width="120" height="48" rx="8" /><text x="200" y="157">Kali Purple</text><text x="200" y="173" class="d-sub">analyst · Splunk</text></g>
+                <text x="130" y="56" class="d-label">WAN</text><text x="262" y="56" class="d-label">LAN</text>
+              </svg>
+              <figcaption class="mono">exploit via pfSense · traced in Splunk</figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <!-- LABS -->
+      <section class="section wrap" id="labs" aria-labelledby="labs-title">
+        <h2 id="labs-title"><span class="num mono">03</span> Network Security Labs</h2>
+        <div class="course prose">
+          <p class="course-meta mono">Network Security · Marist University · Fall 2026</p>
+          <p>
+            A hands-on course built around isolated virtual labs: designing a
+            secure test network, capturing and analyzing traffic, reconnaissance
+            and vulnerability assessment, OSINT, malware triage, and network
+            detection and incident response. Each lab is written up as a formal
+            report.
+          </p>
+        </div>
+        <ol class="labs">
+          <li class="lab">
+            <p class="lab-num mono">Lab 01</p>
+            <h3><a href="assets/netsec/01-Building%20and%20Validating%20a%20Virtual%20Network%20Security%20Test%20Lab.pdf">Building and Validating a Virtual Network Security Test Lab<span class="sr-only"> (PDF report)</span></a></h3>
+            <p>Stood up an isolated host-only network with a Windows Server domain controller (AD DS/DNS), a domain-joined Windows 11 client, and a Kali box to validate it with Nmap.</p>
+            <ul class="tags" aria-label="Tools"><li>VMware</li><li>AD DS</li><li>DNS</li><li>Nmap</li></ul>
+            <p class="lab-open mono" aria-hidden="true">Read report (PDF) →</p>
+          </li>
+          <li class="lab">
+            <p class="lab-num mono">Lab 02</p>
+            <h3><a href="assets/netsec/02-Capturing%20and%20Analyzing%20Network%20Traffic.pdf">Capturing and Analyzing Network Traffic<span class="sr-only"> (PDF report)</span></a></h3>
+            <p>Captured DNS, ICMP, SMB, RDP, NBNS, and SSH traffic between a domain client and controller, comparing what encrypted and cleartext protocols reveal.</p>
+            <ul class="tags" aria-label="Tools"><li>Wireshark</li><li>Packet analysis</li></ul>
+            <p class="lab-open mono" aria-hidden="true">Read report (PDF) →</p>
+          </li>
+          <li class="lab">
+            <p class="lab-num mono">Lab 03</p>
+            <h3><a href="assets/netsec/03-Active%20Reconnaissance%20and%20Vulnerability%20Assessment.pdf">Active Reconnaissance and Vulnerability Assessment<span class="sr-only"> (PDF report)</span></a></h3>
+            <p>Scanned, enumerated, and validated vulnerabilities on a Metasploitable target from Kali under a defined scope and rules of engagement.</p>
+            <ul class="tags" aria-label="Tools"><li>Nmap</li><li>Nessus</li><li>Kali</li></ul>
+            <p class="lab-open mono" aria-hidden="true">Read report (PDF) →</p>
+          </li>
+          <li class="lab lab-private">
+            <p class="lab-num mono">Lab 04</p>
+            <h3>Threat Intelligence, OSINT, and External Attack Surface Analysis</h3>
+            <p>Passive OSINT investigation of an organization's external footprint: domain registration, email conventions, and exposed infrastructure.</p>
+            <ul class="tags" aria-label="Tools"><li>OSINT</li><li>DNS recon</li><li>Threat intel</li></ul>
+            <p class="lab-open mono">Report available on request</p>
+          </li>
+          <li class="lab">
+            <p class="lab-num mono">Lab 05</p>
+            <h3><a href="assets/netsec/05-Malicious%20Document%20Triage%20and%20Malware%20Analysis%20Lab%20Report.pdf">Malicious Document Triage and Malware Analysis<span class="sr-only"> (PDF report)</span></a></h3>
+            <p>Static analysis of three suspicious Word documents in an isolated REMnux VM; identified two as malicious via macros and encoded PowerShell and extracted IOCs.</p>
+            <ul class="tags" aria-label="Tools"><li>REMnux</li><li>oletools</li><li>ExifTool</li><li>Hybrid Analysis</li></ul>
+            <p class="lab-open mono" aria-hidden="true">Read report (PDF) →</p>
+          </li>
+          <li class="lab">
+            <p class="lab-num mono">Lab 06</p>
+            <h3><a href="assets/netsec/06-Network%20Detection%2C%20Security%20Monitoring%2C%20and%20Incident%20Analysis.pdf">Final Project: Network Detection, Security Monitoring, and Incident Analysis<span class="sr-only"> (PDF report)</span></a></h3>
+            <p>Traced an infection chain in public PCAPs from a compromised website to NetSupport RAT control and StealC exfiltration, then delivered IOCs and remediation steps.</p>
+            <ul class="tags" aria-label="Tools"><li>Clear NDR</li><li>Suricata</li><li>Wireshark</li><li>Incident response</li></ul>
+            <p class="lab-open mono" aria-hidden="true">Read report (PDF) →</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section wrap" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title"><span class="num mono">04</span> Skills</h2>
+        <dl class="skills">
+          <div><dt class="mono">Security &amp; Networking</dt><dd>Splunk Enterprise Security (SPL), Wireshark, Active Directory, Microsoft 365 Security, pfSense, DHCP/DNS, Cisco CLI, MITRE ATT&amp;CK</dd></div>
+          <div><dt class="mono">Systems &amp; Deployment</dt><dd>Windows Server, Windows 10/11, Linux (Kali, Ubuntu, Arch), macOS, VMware, MDT, WDS, PXE, Azure</dd></div>
+          <div><dt class="mono">Languages &amp; Tools</dt><dd>Python, PowerShell, SQL/PostgreSQL, Bash, TypeScript/JavaScript, HTML/CSS, Git</dd></div>
+          <div><dt class="mono">Coursework</dt><dd>Intro to Cybersecurity, Computer Forensics, Mobile Security, Network Security, Data Communications &amp; Networks, Internetworking</dd></div>
+        </dl>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section wrap" id="about" aria-labelledby="about-title">
+        <h2 id="about-title"><span class="num mono">05</span> About</h2>
+        <div class="about">
+          <div class="avatar" aria-hidden="true">MD</div>
+          <div class="prose">
+            <p>
+              I'm a cybersecurity student at Marist University (B.S. Cybersecurity,
+              expected May 2027; minors in Computer Science, Information Systems,
+              and Music · GPA 3.82). I like work where security and operations
+              meet: detection, identity, endpoints, and the automation that keeps
+              them sane.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section wrap" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title"><span class="num mono">06</span> Contact</h2>
+        <div class="contact">
+          <div class="prose">
+            <p>The fastest way to reach me is email. I'm happy to talk about internships, full-time roles, or security projects.</p>
+            <ul class="contact-list mono">
+              <li><a href="mailto:max.debin21@gmail.com">max.debin21@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/max-debin/">linkedin.com/in/max-debin</a></li>
+              <li><a href="https://github.com/DrMaxD">github.com/DrMaxD</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/xpwwdwpv" method="POST">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Max Debin</p>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/max-debin/">LinkedIn</a></li>
+          <li><a href="https://github.com/DrMaxD">GitHub</a></li>
+          <li><a href="https://github.com/DrMaxD/MDWebsite">Source</a></li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
